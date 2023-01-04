@@ -66,7 +66,7 @@ def verCheck():
             sleep(5)
             system("clear")
     else:
-        print('{1}[{0}^{1}] {0}Failed To Get Update [Status:{1}{3}{0}]\n'.format(GREEN, RED, DEFAULT))
+        print('{1}[{0}^{1}] {0}Failed To Get Update [Status:{1}{2}{0}]\n'.format(GREEN, RED, DEFAULT))
 
      
 def checkPHP(): # PHP installation Check
